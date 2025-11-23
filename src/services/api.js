@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'http://localhost:8000';
+const API_URL = 'https://diabetes-prediction-backend-vtpb.onrender.com';
 
 export const predictDiabetes = async (data) => {
     try {
